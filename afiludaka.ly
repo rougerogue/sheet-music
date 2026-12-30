@@ -23,8 +23,7 @@
   e2:m7.5- ees:7 d1:7 g1:m d:7 \break
 
  }
-  \layout {}
-  \midi {}
+
 
 
  
