@@ -8,8 +8,8 @@
 \paper {
   indent = 0
   ragged-right = ##f
-}
-
+ }
+ 
 \new ChordGrid \chordmode {
   s1 s1 s1 d1:7 \break
   g1:maj7 g1:maj6 g1:maj7  g1:maj6 \break
@@ -23,9 +23,8 @@
   e2:m7.5- ees:7 d1:7 g1:m d:7 \break
 
  }
-
   \layout {}
   \midi {}
-  
+
 
  
